@@ -2,3 +2,4 @@
 
 * [Overview](Home)
 * [Installation](Installation)
+* [Graphviz](Graphviz)
