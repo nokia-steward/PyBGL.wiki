@@ -1,6 +1,8 @@
 # Overview
 
-Graphviz is a well-known tool dedicated to export graph in various formats (e.g. svg, jpg, etc.). If you are working in a Jupyter ipython notebook, it is possible to display graphviz results directly in your notebook using the gvmagic extension. 
+[Graphviz](https://en.wikipedia.org/wiki/Graphviz) is a well-known tool dedicated to export graph in various formats (e.g. svg, jpg, etc.). If you are working in a Jupyter ipython notebook, it is possible to display [Graphviz](https://en.wikipedia.org/wiki/Graphviz) results directly in your Jupyter notebook using the `gvmagic` extension.
+
+Note that graphviz provides several engine to compute how to place the vertices of your graph in the output image. For small graphs, you should use  ̀dot`. For large graphs, prefer `fdp` which is significantly faster.
 
 # Graphviz
 ## Installation
