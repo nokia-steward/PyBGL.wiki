@@ -16,7 +16,7 @@ PyBGL focuses on two parts of the Boost library:
 * [Dijkstra's algorithm](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm),
 * [Tarjan's strongly connected components algorithm](https://en.wikipedia.org/wiki/Tarjan%27s_strongly_connected_components_algorithm)
 
-# Is PyBGL simple?
+# Is PyBGL simple to use?
 
 * Take a to look our [tests scripts](https://github.com/nokia/PyBGL/tree/master/tests) to see some simple examples. they are meant to be short, quite complete and as simple as possible. This is a good start to understand how to use this module.
 * If you are used to Boost, this will be easy because the function are named in the same way and the design is similar.
