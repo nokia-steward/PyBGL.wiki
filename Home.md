@@ -10,7 +10,7 @@ PyBGL focuses on two parts of the Boost library:
 
 `property map`: they are one of the cornerstone to design algorithm with low assumptions concerning the parameters.
 
-`graph`: this part of Boost is related to graph structure and well-known graph algorithms. Currently, the following algorithms are supported in PyBGL:
+`graph`: this part of Boost is related to graph structure and well-known graph algorithms. PyBGL provides classes for directed and undirected graphs. Currently, the following algorithms are supported in PyBGL:
 * [Depth First Search](https://en.wikipedia.org/wiki/Depth-first_search),
 * [Breadth First Search](https://en.wikipedia.org/wiki/Breadth-first_search),
 * [Dijkstra's algorithm](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm),
