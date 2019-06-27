@@ -10,7 +10,7 @@ sudo apt-get install git python3 python3-setuptools
 * Install [anaconda python3](https://www.anaconda.com/download/#linux)
 * Install [cygwin](https://www.cygwin.com/) (and git inside), or directly a [git client](https://git-scm.com/downloads) for windows.
 
-# Installing of PyBGL
+# Install PyBGL
 
 From you shell (cygwin / Git bash if you are under Windows)
 ```
