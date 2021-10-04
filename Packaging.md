@@ -18,6 +18,8 @@ password = pypi-xxxxxxxxxxxxxxxxxxxxxx
 
 ## Rebuild the package
 
+Check the package and upload it:
+
 .. code:: shell
 
   python3 setup.py build sdist
