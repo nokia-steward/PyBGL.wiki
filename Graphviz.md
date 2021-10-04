@@ -7,7 +7,6 @@ Note that graphviz provides several engine to compute how to place the vertices 
 # Graphviz
 ## Installation
 
-* **Windows:** Install [Cygwin](www.cygwin.com).
 * **Debian / Ubuntu**
 ```sh
 sudo apt update
