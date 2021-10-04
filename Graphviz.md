@@ -31,7 +31,7 @@ See `man dot`.
  sudo apt update
  sudo apt install jupyter-notebook
 ```
-* Under Linux, [anaconda](https://www.anaconda.com/distribution/)-based installation can also be considered.
+* Under Linux, [anaconda](https://www.anaconda.com/distribution/)-based installation may also be considered.
 
 ## Usage
 
