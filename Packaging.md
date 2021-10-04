@@ -1,3 +1,29 @@
+# PyPI
+## Pre-requisites
+
+1. Install the packages needed to interact with [PyPI](https://pypi.org/). For example, under Debian-based distribution, run:
+
+.. code:: shell
+
+  sudo apt update
+  sudo apt install python3-twine
+
+2. Assuming you're involved in this package, configure your ``~/.pypirc`` by providing your PyPI login and the appropriate token. For further details, see [this link](https://packaging.python.org/guides/distributing-packages-using-setuptools/#uploading-your-project-to-pypi).
+
+```
+[pypi]
+username = your_pypi_login
+password = pypi-xxxxxxxxxxxxxxxxxxxxxx
+```
+
+## Rebuild the package
+
+.. code:: shell
+
+  python3 setup.py build sdist
+  twine check dist/*
+  twine upload dist/*
+
 # Linux packages
 ## Pre-requisites
 
