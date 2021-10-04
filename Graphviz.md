@@ -73,6 +73,9 @@ GraphvizStyle.set_fg_color("grey")
   * ``extra_style``: extra style (e.g. ``splines``).
 
 # gvmagic
+
+``gvmagic`` is a jupyter notebook extension enabling some magics like ``%dotstr`` that may be handy in some situations.
+
 ## Installation
 
 * **Anaconda**
