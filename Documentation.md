@@ -8,8 +8,8 @@ The PyBGL has been documented to be compliant with [Sphinx](https://en.wikipedia
 * **Debian / Ubuntu**
 
 ```bash
-sudo apt-get update
-sudo apt-get install python3-sphinx make
+sudo apt update
+sudo apt install python3-sphinx make
 ```
 
 # Usage
