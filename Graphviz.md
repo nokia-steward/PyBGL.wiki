@@ -10,8 +10,8 @@ Note that graphviz provides several engine to compute how to place the vertices 
 * **Windows:** Install [Cygwin](www.cygwin.com).
 * **Debian / Ubuntu**
 ```sh
-sudo apt-get update
-sudo apt-get install graphviz
+sudo apt update
+sudo apt install graphviz
 ```
 
 ## Usage
@@ -29,8 +29,8 @@ See `man dot`.
 * **Debian / Ubuntu**
 
 ```sh
- sudo apt-get update
- sudo apt-get install jupyter-notebook
+ sudo apt update
+ sudo apt install jupyter-notebook
 ```
 * Under Linux, [anaconda](https://www.anaconda.com/distribution/)-based installation can also be considered.
 
