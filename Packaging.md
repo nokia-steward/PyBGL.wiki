@@ -47,7 +47,7 @@ sudo apt install python3-setuptools python3-stdeb rpm
 To build the ``.rpm`` package (in ``dist/``), run:
 
 ```sh
-cd ~/git/pybgl/tests/
+cd ~/git/pybgl/
 python3 setup.py bdist_rpm
 ```
 
