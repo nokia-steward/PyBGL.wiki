@@ -4,3 +4,4 @@
 * [Installation](Installation)
 * [Graphviz](Graphviz)
 * [Documentation](Documentation)
+* [Packaging](Packaging)
