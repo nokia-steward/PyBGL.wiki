@@ -65,12 +65,12 @@ from pybgl.graphviz import GraphvizStyle
 GraphvizStyle.set_fg_color("grey")
 ```
 * Note that `ipynb_display_graph` and `.to_dot` support optional parameter to customize the graph rendering (see e.g. `automaton.py`):
-** ``dv``: default vertex style;
-** ``de``: default edge style;
-** ``dg``: graph style;
-** ``dpv``: vertex-dependant style;
-** ``dpe``: edge-dependant style;
-** ``extra_style``: extra style (e.g. ``splines``).
+  * ``dv``: default vertex style;
+  * ``de``: default edge style;
+  * ``dg``: graph style;
+  * ``dpv``: vertex-dependant style;
+  * ``dpe``: edge-dependant style;
+  * ``extra_style``: extra style (e.g. ``splines``).
 
 # gvmagic
 ## Installation
