@@ -1,3 +1,5 @@
+__TOC__
+
 # PyPI
 ## Pre-requisites
 
