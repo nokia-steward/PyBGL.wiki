@@ -4,7 +4,6 @@ The PyBGL has been documented to be compliant with [Sphinx](https://en.wikipedia
 
 # Installation
 
-* **Windows**: Install [Cygwin](www.cygwin.com).
 * **Debian / Ubuntu**
 
 ```bash
