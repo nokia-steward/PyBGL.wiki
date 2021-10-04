@@ -47,6 +47,31 @@ jupyter notebook
 jupyter-notebook
 ```
 
+## Drawing graphs
+
+* Minimal example (in a Jupyter notebook):
+```py
+from pybgl.graph import *
+from pybgl.ipynb import ipynb_display_graph
+
+g = DirectedGraph(2)
+add_edge(0, 1, g)
+print(g.to_dot())       # Print the Graphviz description of the graph
+ipynb_display_graph(g)  # Render the graph in Jupyter using Graphviz
+```
+* If you use dark theme, it is recommended to change the default foreground color:
+```py
+from pybgl.graphviz import GraphvizStyle
+GraphvizStyle.set_fg_color("grey")
+```
+* Note that `ipynb_display_graph` and `.to_dot` support optional parameter to customize the graph rendering (see e.g. `automaton.py`):
+** ``dv``: default vertex style;
+** ``de``: default edge style;
+** ``dg``: graph style;
+** ``dpv``: vertex-dependant style;
+** ``dpe``: edge-dependant style;
+** ``extra_style``: extra style (e.g. ``splines``).
+
 # gvmagic
 ## Installation
 
