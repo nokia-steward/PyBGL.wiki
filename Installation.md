@@ -1,30 +1,33 @@
-# Install dependencies
+# Install the dependencies
+
+PyBGL requires Python 3.
+
 ## Debian, Ubuntu, etc.
 
+```shell
+sudo apt update
+sudo apt install python3
 ```
-sudo apt-get update
-sudo apt-get install git python3 python3-setuptools
-```
-## Windows
 
-* Install [anaconda python3](https://www.anaconda.com/download/#linux)
-* Install [cygwin](https://www.cygwin.com/) (and git inside), or directly a [git client](https://git-scm.com/downloads) for windows.
+# Installation of PyBGL
+## git
 
-# Install PyBGL
-
-From you shell (cygwin / Git bash if you are under Windows)
-```
+```shell
+sudo apt install git python3-setuptools 
 mkdir ~/git
 cd ~/git
-git clone https://github.com/nokia/PyBGL
-cd ~/git/PyBGL
+git clone https://github.com/nokia/pybgl 
+cd PyBGL
 sudo python3 ./setup.py install
+```
+
+## pip
+
+```shell
+sudo apt install python3-pip
+sudo pip3 install pybgl
 ```
 
 # Test
 
-Check if you can import pybgl from your Python3 interpreter.
-```
-python3
->>> import pybgl
-```
+To check your installation, see [this page](https://github.com/nokia/pybgl/wiki/Tests).
