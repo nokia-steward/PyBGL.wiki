@@ -2,7 +2,7 @@
 
 The [GitHub CI](https://github.com/nokia/PyBGL/blob/master/.github/workflows/publish_on_pypi.yml) automatically publishes the release once [it is drafted](https://github.com/nokia/PyBGL/releases). The new release appears after few minutes [here](https://pypi.org/project/pybgl/#history).
 
-The step below are only here to recall what you would have to do without relying on the CI.
+The steps below are only here to recall what you would have to do without relying on the CI.
 
 ## Pre-requisites
 
