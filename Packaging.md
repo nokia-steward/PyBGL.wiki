@@ -21,8 +21,7 @@ password = pypi-xxxxxxxxxxxxxxxxxxxxxx
 Build, check and upload the package:
 
 ```sh
-python3 setup.py sdist
-python3 -m build --wheel
+poetry build
 twine check dist/*
 twine upload dist/*
 ```
@@ -42,6 +41,7 @@ For example, under Debian-based distribution, run:
 sudo apt update
 sudo apt install python3-setuptools python3-stdeb rpm
 ```
+As for now ``poetry`` can't build ``.deb`` or ``.rpm``, follow [these steps](https://stackoverflow.com/a/63309745/14851404).
 
 ## ``.rpm`` package
 
