@@ -1,4 +1,7 @@
 # PyPI
+
+The [GitHub CI](https://github.com/nokia/PyBGL/blob/master/.github/workflows/publish_on_pypi.yml) automatically publishes the release once [it is drafted](https://github.com/nokia/PyBGL/releases). The new release appears after few minutes [here](https://pypi.org/project/pybgl/#history).
+
 ## Pre-requisites
 
 1. Install the packages needed to interact with [PyPI](https://pypi.org/). For example, under Debian-based distribution, run:
