@@ -22,8 +22,7 @@ Build, check and upload the package:
 
 ```sh
 poetry build
-twine check dist/*
-twine upload dist/*
+poetry publish
 ```
 
 # Linux packages
